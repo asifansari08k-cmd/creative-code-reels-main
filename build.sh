@@ -8,14 +8,11 @@ PROJECTS=(
   "floating-flower-garden"
   "gypsophila-golden"
   "christmas-tree-sentences"
-  "sorry-portrait"
-  "love-letter-portrait"
   "i-miss-you-universe"
   "love-words-flower"
   "love-heart-td"
   "particle-rose-bouquet"
   "code-sakura"
-  "her-garden"
   "one-tree-four-seasons"
 )
 
@@ -56,7 +53,6 @@ for proj in "${PROJECTS[@]}"; do
     cp -r "$proj/." "_site/$proj/"
   fi
 
-  # Extra node_modules copy ho gaya ho to hata dein
   rm -rf "_site/$proj/node_modules"
 done
 
@@ -87,18 +83,15 @@ cat << 'EOF' > _site/index.html
     <a href="./floating-flower-garden/">Floating Flower Garden</a>
     <a href="./gypsophila-golden/">Gypsophila Golden</a>
     <a href="./christmas-tree-sentences/">Christmas Tree Sentences</a>
-    <a href="./sorry-portrait/">Sorry Portrait</a>
-    <a href="./love-letter-portrait/">Love Letter Portrait</a>
     <a href="./i-miss-you-universe/">I Miss You Universe</a>
     <a href="./love-words-flower/">Love Words Flower</a>
     <a href="./love-heart-td/">Love Heart TD</a>
     <a href="./particle-rose-bouquet/">Particle Rose Bouquet</a>
     <a href="./code-sakura/">Code Sakura</a>
-    <a href="./her-garden/">Her Garden</a>
     <a href="./one-tree-four-seasons/">One Tree Four Seasons</a>
   </div>
 </body>
 </html>
 EOF
 
-echo "=== All 12 projects ready in _site ==="
+echo "=== All 9 projects ready in _site ==="
