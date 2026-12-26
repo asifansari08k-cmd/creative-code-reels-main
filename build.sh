@@ -61,7 +61,7 @@ if [ -f "_site/code-sakura/code-sakura.html" ] && [ ! -f "_site/code-sakura/inde
   cp "_site/code-sakura/code-sakura.html" "_site/code-sakura/index.html"
 fi
 
-# Sabhi built projects me @arpita_techai branding ko MAGMA se replace karein
+# Sabhi built projects me @arpita_techai branding ko ZUBI se replace karein
 node -e '
 const fs = require("fs");
 const path = require("path");
@@ -75,9 +75,9 @@ function walk(dir) {
     } else if (exts.has(path.extname(entry.name).toLowerCase())) {
       const content = fs.readFileSync(full, "utf8");
       const updated = content
-        .replace(/@?arpita[._\-\s]*techai/gi, "MAGMA")
-        .replace(/@?arpita[._\-\s]*tech/gi, "MAGMA")
-        .replace(/arpita/gi, "MAGMA");
+        .replace(/@?arpita[._\-\s]*techai/gi, "ZUBI")
+        .replace(/@?arpita[._\-\s]*tech/gi, "ZUBI")
+        .replace(/arpita/gi, "ZUBI");
       if (updated !== content) {
         fs.writeFileSync(full, updated, "utf8");
         console.log("Updated branding in:", full);
@@ -89,14 +89,14 @@ function walk(dir) {
 walk("_site");
 '
 
-# Root Gallery Page generate karein (MAGMA branding ke saath)
+# Root Gallery Page generate karein (ZUBI branding ke saath)
 cat << 'EOF' > _site/index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MAGMA</title>
+  <title>ZUBI</title>
   <style>
     body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 32px; margin: 0; }
     h1 { text-align: center; margin-bottom: 24px; letter-spacing: 2px; }
@@ -107,7 +107,7 @@ cat << 'EOF' > _site/index.html
   </style>
 </head>
 <body>
-  <h1>MAGMA</h1>
+  <h1>ZUBI</h1>
   <div class="grid">
     <a href="./floating-flower-garden/">Floating Flower Garden</a>
     <a href="./gypsophila-golden/">Gypsophila Golden</a>
@@ -119,9 +119,9 @@ cat << 'EOF' > _site/index.html
     <a href="./code-sakura/">Code Sakura</a>
     <a href="./one-tree-four-seasons/">One Tree Four Seasons</a>
   </div>
-  <footer>made by MAGMA</footer>
+  <footer>made by ZUBI</footer>
 </body>
 </html>
 EOF
 
-echo "=== All 9 MAGMA projects ready in _site ==="
+echo "=== All 9 ZUBI projects ready in _site ==="
